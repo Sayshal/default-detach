@@ -1,5 +1,7 @@
 # Default Detach
 
+![Default Detach](https://wiki.3deathsaves.com/default-detach/banner.png)
+
 ![GitHub release](https://img.shields.io/github/v/release/Sayshal/default-detach?style=for-the-badge)
 ![GitHub Downloads (specific asset, all releases)](<https://img.shields.io/github/downloads/Sayshal/default-detach/module.zip?style=for-the-badge&logo=foundryvirtualtabletop&logoColor=white&logoSize=auto&label=Downloads%20(Total)&color=ff144f>)
 ![GitHub Downloads (specific asset, latest release)](<https://img.shields.io/github/downloads/Sayshal/default-detach/latest/module.zip?sort=date&style=for-the-badge&logo=foundryvirtualtabletop&logoColor=white&logoSize=auto&label=Downloads%20(Latest)&color=ff144f>)
